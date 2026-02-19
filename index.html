@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LaunchKit AI - Modern SaaS Landing System. Build high-converting landing pages in minutes.">
+    <title>LaunchKit AI – Modern SaaS Landing System</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ============================================
+         NAVIGATION
+         ============================================ -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">◆</span>
+                <span class="logo-text">LaunchKit<span class="logo-accent">AI</span></span>
+            </a>
+            
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#features">Features</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#blog">Blog</a></li>
+            </ul>
+            
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <span class="theme-icon sun">☀️</span>
+                    <span class="theme-icon moon">🌙</span>
+                </button>
+                <a href="#" class="btn btn-ghost">Log In</a>
+                <a href="#" class="btn btn-primary">Get Started</a>
+            </div>
+            
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#" class="btn btn-primary btn-block">Get Started Free</a></li>
+        </ul>
+    </div>
+
+    <!-- ============================================
+         HERO SECTION SWITCHER
+         ============================================ -->
+    <section class="hero-switcher">
+        <div class="hero-tabs">
+            <button class="hero-tab active" data-hero="ai">AI SaaS</button>
+            <button class="hero-tab" data-hero="analytics">Analytics</button>
+            <button class="hero-tab" data-hero="startup">Startup</button>
+        </div>
+    </section>
+
+    <!-- ============================================
+         HERO 1: AI SAAS
+         ============================================ -->
+    <section class="hero hero-ai active" id="hero-ai">
+        <div class="hero-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        
+        <div class="container hero-content">
+            <div class="hero-badge animate-fade-in">
+                <span class="badge-dot"></span>
+                <span>Powered by Ascheleo</span>
+            </div>
+            
+            <h1 class="hero-title animate-fade-in-up">
+                Build Intelligent Apps<br>
+                <span class="gradient-text">10x Faster with AI</span>
+            </h1>
+            
+            <p class="hero-subtitle animate-fade-in-up delay-1">
+                The all-in-one AI platform that transforms your ideas into production-ready 
+                applications. No coding required. Start building in minutes.
+            </p>
+            
+            <div class="hero-cta animate-fade-in-up delay-2">
+                <a href="#" class="btn btn-primary btn-lg">
+                    <span>Start Free Trial</span>
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <a href="#" class="btn btn-glass btn-lg">
+                    <svg class="btn-icon-left" viewBox="0 0 24 24" fill="currentColor">
+                        <polygon points="5,3 19,12 5,21"/>
+                    </svg>
+                    <span>Watch Demo</span>
+                </a>
+            </div>
+            
+            <div class="hero-stats animate-fade-in-up delay-3">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="50000">0</span>
+                    <span class="stat-label">Active Users</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="99.9">0</span>
+                    <span class="stat-suffix">%</span>
+                    <span class="stat-label">Uptime</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="4.9">0</span>
+                    <span class="stat-suffix">★</span>
+                    <span class="stat-label">User Rating</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Mock Dashboard UI -->
+        <div class="hero-dashboard animate-fade-in-up delay-4">
+            <div class="dashboard-window glass">
+                <div class="window-header">
+                    <div class="window-dots">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <span class="window-title">LaunchKit AI Dashboard</span>
+                </div>
+                <div class="window-content">
+                    <div class="dashboard-sidebar">
+                        <div class="sidebar-item active">📊 Dashboard</div>
+                        <div class="sidebar-item">🤖 AI Models</div>
+                        <div class="sidebar-item">📁 Projects</div>
+                        <div class="sidebar-item">⚙️ Settings</div>
+                    </div>
+                    <div class="dashboard-main">
+                        <div class="dashboard-card">
+                            <div class="card-header">
+                                <span>AI Requests</span>
+                                <span class="badge-success">+24%</span>
+                            </div>
+                            <div class="chart-placeholder">
+                                <div class="chart-bar" style="height: 40%"></div>
+                                <div class="chart-bar" style="height: 65%"></div>
+                                <div class="chart-bar" style="height: 45%"></div>
+                                <div class="chart-bar" style="height: 80%"></div>
+                                <div class="chart-bar" style="height: 55%"></div>
+                                <div class="chart-bar" style="height: 90%"></div>
+                                <div class="chart-bar active" style="height: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="dashboard-metrics">
+                            <div class="metric-card">
+                                <span class="metric-value">2.4M</span>
+                                <span class="metric-label">API Calls</span>
+                            </div>
+                            <div class="metric-card">
+                                <span class="metric-value">156ms</span>
+                                <span class="metric-label">Avg Response</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         HERO 2: ANALYTICS
+         ============================================ -->
+    <section class="hero hero-analytics" id="hero-analytics">
+        <div class="hero-bg">
+            <div class="gradient-orb orb-1 blue"></div>
+            <div class="gradient-orb orb-2 cyan"></div>
+            <div class="data-particles"></div>
+        </div>
+        
+        <div class="container hero-content">
+            <div class="hero-badge animate-fade-in">
+                <span class="badge-dot blue"></span>
+                <span>Real-time Analytics Platform</span>
+            </div>
+            
+            <h1 class="hero-title animate-fade-in-up">
+                Data-Driven Decisions<br>
+                <span class="gradient-text-blue">Made Simple</span>
+            </h1>
+            
+            <p class="hero-subtitle animate-fade-in-up delay-1">
+                Transform raw data into actionable insights. Our analytics platform helps 
+                you understand your customers and grow your business.
+            </p>
+            
+            <div class="hero-cta animate-fade-in-up delay-2">
+                <a href="#" class="btn btn-blue btn-lg">
+                    <span>Start Analyzing</span>
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </a>
+                <a href="#" class="btn btn-glass btn-lg">View Live Demo</a>
+            </div>
+            
+            <div class="hero-logos animate-fade-in-up delay-3">
+                <span class="logos-label">Trusted by teams at</span>
+                <div class="logo-grid">
+                    <div class="company-logo">Stripe</div>
+                    <div class="company-logo">Notion</div>
+                    <div class="company-logo">Figma</div>
+                    <div class="company-logo">Linear</div>
+                    <div class="company-logo">Vercel</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-dashboard analytics-dashboard animate-fade-in-up delay-4">
+            <div class="analytics-grid">
+                <div class="analytics-card glass">
+                    <div class="analytics-header">
+                        <span>Revenue</span>
+                        <span class="trend up">↑ 12%</span>
+                    </div>
+                    <div class="analytics-value">$84,254</div>
+                    <div class="mini-chart">
+                        <svg viewBox="0 0 100 30">
+                            <polyline points="0,25 15,20 30,22 45,15 60,18 75,8 100,12" fill="none" stroke="url(#blueGradient)" stroke-width="2"/>
+                            <defs>
+                                <linearGradient id="blueGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                    <stop offset="0%" style="stop-color:#3b82f6"/>
+                                    <stop offset="100%" style="stop-color:#06b6d4"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+                <div class="analytics-card glass">
+                    <div class="analytics-header">
+                        <span>Users</span>
+                        <span class="trend up">↑ 8%</span>
+                    </div>
+                    <div class="analytics-value">12,847</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 72%"></div>
+                    </div>
+                </div>
+                <div class="analytics-card glass wide">
+                    <div class="analytics-header">
+                        <span>Conversion Rate</span>
+                    </div>
+                    <div class="donut-chart">
+                        <svg viewBox="0 0 36 36">
+                            <path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="3"/>
+                            <path d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" fill="none" stroke="url(#blueGradient)" stroke-width="3" stroke-dasharray="68, 100"/>
+                        </svg>
+                        <span class="donut-value">68%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         HERO 3: STARTUP/PRODUCTIVITY
+         ============================================ -->
+    <section class="hero hero-startup" id="hero-startup">
+        <div class="hero-bg">
+            <div class="gradient-orb orb-1 green"></div>
+            <div class="gradient-orb orb-2 yellow"></div>
+        </div>
+        
+        <div class="container hero-content">
+            <div class="hero-badge animate-fade-in">
+                <span class="badge-dot green"></span>
+                <span>Used by 10,000+ Teams</span>
+            </div>
+            
+            <h1 class="hero-title animate-fade-in-up">
+                Ship Products<br>
+                <span class="gradient-text-green">Faster Than Ever</span>
+            </h1>
+            
+            <p class="hero-subtitle animate-fade-in-up delay-1">
+                The modern workspace for ambitious teams. Collaborate, plan, and execute 
+                at lightning speed with our all-in-one productivity platform.
+            </p>
+            
+            <div class="hero-cta animate-fade-in-up delay-2">
+                <div class="email-capture">
+                    <input type="email" placeholder="Enter your work email" class="email-input">
+                    <button class="btn btn-green">Get Started</button>
+                </div>
+                <p class="cta-note">Free 14-day trial • No credit card required</p>
+            </div>
+            
+            <div class="hero-features animate-fade-in-up delay-3">
+                <div class="hero-feature">
+                    <span class="feature-check">✓</span>
+                    <span>Unlimited Projects</span>
+                </div>
+                <div class="hero-feature">
+                    <span class="feature-check">✓</span>
+                    <span>Team Collaboration</span>
+                </div>
+                <div class="hero-feature">
+                    <span class="feature-check">✓</span>
+                    <span>Advanced Analytics</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-dashboard startup-dashboard animate-fade-in-up delay-4">
+            <div class="kanban-board glass">
+                <div class="kanban-column">
+                    <div class="column-header">📋 To Do <span class="count">3</span></div>
+                    <div class="kanban-card">Design homepage mockup</div>
+                    <div class="kanban-card">User research interviews</div>
+                    <div class="kanban-card">API documentation</div>
+                </div>
+                <div class="kanban-column">
+                    <div class="column-header">🔄 In Progress <span class="count">2</span></div>
+                    <div class="kanban-card highlight">Dashboard redesign</div>
+                    <div class="kanban-card">Payment integration</div>
+                </div>
+                <div class="kanban-column">
+                    <div class="column-header">✅ Done <span class="count">4</span></div>
+                    <div class="kanban-card done">Authentication system</div>
+                    <div class="kanban-card done">Database setup</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         LOGOS / SOCIAL PROOF
+         ============================================ -->
+    <section class="logos-section">
+        <div class="container">
+            <p class="logos-title">Trusted by innovative companies worldwide</p>
+            <div class="logos-marquee">
+                <div class="logos-track">
+                    <div class="logo-item">Stripe</div>
+                    <div class="logo-item">Shopify</div>
+                    <div class="logo-item">Notion</div>
+                    <div class="logo-item">Figma</div>
+                    <div class="logo-item">Vercel</div>
+                    <div class="logo-item">Linear</div>
+                    <div class="logo-item">Framer</div>
+                    <div class="logo-item">Webflow</div>
+                    <!-- Duplicate for seamless loop -->
+                    <div class="logo-item">Stripe</div>
+                    <div class="logo-item">Shopify</div>
+                    <div class="logo-item">Notion</div>
+                    <div class="logo-item">Figma</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FEATURES SECTION
+         ============================================ -->
+    <section class="section features-section" id="features">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Features</span>
+                <h2 class="section-title">Everything you need to <span class="gradient-text">succeed</span></h2>
+                <p class="section-subtitle">Powerful features designed to help you build, launch, and scale your product faster than ever before.</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card" data-animate="fade-up">
+                    <div class="feature-icon gradient-purple">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Modular Architecture</h3>
+                    <p class="feature-desc">Build with reusable components that scale with your needs. Our modular system adapts to any project size.</p>
+                </div>
+                
+                <div class="feature-card" data-animate="fade-up" data-delay="100">
+                    <div class="feature-icon gradient-blue">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M12 6v6l4 2"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Real-time Updates</h3>
+                    <p class="feature-desc">See changes instantly with our real-time synchronization. Collaborate with your team seamlessly.</p>
+                </div>
+                
+                <div class="feature-card" data-animate="fade-up" data-delay="200">
+                    <div class="feature-icon gradient-green">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">99.9% Uptime</h3>
+                    <p class="feature-desc">Enterprise-grade reliability you can count on. Your application stays online when it matters most.</p>
+                </div>
+                
+                <div class="feature-card" data-animate="fade-up" data-delay="300">
+                    <div class="feature-icon gradient-orange">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Bank-level Security</h3>
+                    <p class="feature-desc">Your data is protected with AES-256 encryption and SOC 2 compliance. Security is our top priority.</p>
+                </div>
+                
+                <div class="feature-card" data-animate="fade-up" data-delay="400">
+                    <div class="feature-icon gradient-pink">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Team Collaboration</h3>
+                    <p class="feature-desc">Work together effortlessly with built-in collaboration tools. Comments, mentions, and real-time editing.</p>
+                </div>
+                
+                <div class="feature-card" data-animate="fade-up" data-delay="500">
+                    <div class="feature-icon gradient-cyan">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Advanced Analytics</h3>
+                    <p class="feature-desc">Gain insights with detailed analytics and custom reports. Make data-driven decisions with confidence.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         ADVANCED FEATURES
+         ============================================ -->
+    <section class="section advanced-features">
+        <div class="container">
+            <div class="advanced-feature-row" data-animate="fade-up">
+                <div class="advanced-feature-content">
+                    <span class="section-tag">AI-Powered</span>
+                    <h3 class="advanced-feature-title">Intelligent Automation</h3>
+                    <p class="advanced-feature-desc">Let AI handle the repetitive tasks while you focus on what matters. Our smart automation learns your patterns and optimizes your workflow.</p>
+                    <ul class="feature-list">
+                        <li><span class="check">✓</span> Smart task prioritization</li>
+                        <li><span class="check">✓</span> Automated workflows</li>
+                        <li><span class="check">✓</span> Predictive analytics</li>
+                        <li><span class="check">✓</span> Natural language processing</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary">Learn More</a>
+                </div>
+                <div class="advanced-feature-visual">
+                    <div class="feature-mockup glass">
+                        <div class="ai-chat">
+                            <div class="chat-message user">Analyze our Q4 performance</div>
+                            <div class="chat-message ai">
+                                <span class="typing-indicator">
+                                    <span></span><span></span><span></span>
+                                </span>
+                                Based on the data, Q4 revenue increased by 34%...
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="advanced-feature-row reverse" data-animate="fade-up">
+                <div class="advanced-feature-content">
+                    <span class="section-tag">Integrations</span>
+                    <h3 class="advanced-feature-title">Connect Everything</h3>
+                    <p class="advanced-feature-desc">Seamlessly integrate with 100+ tools you already use. From Slack to Salesforce, we've got you covered.</p>
+                    <div class="integration-icons">
+                        <div class="integration-icon">📊</div>
+                        <div class="integration-icon">💬</div>
+                        <div class="integration-icon">📁</div>
+                        <div class="integration-icon">📧</div>
+                        <div class="integration-icon">🔗</div>
+                        <div class="integration-icon">+50</div>
+                    </div>
+                    <a href="#" class="btn btn-glass">View Integrations</a>
+                </div>
+                <div class="advanced-feature-visual">
+                    <div class="integration-visual">
+                        <div class="central-hub">
+                            <span>◆</span>
+                        </div>
+                        <div class="orbit-item" style="--delay: 0s; --distance: 80px;">Slack</div>
+                        <div class="orbit-item" style="--delay: 1s; --distance: 80px;">Notion</div>
+                        <div class="orbit-item" style="--delay: 2s; --distance: 80px;">GitHub</div>
+                        <div class="orbit-item" style="--delay: 3s; --distance: 80px;">Figma</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         STATS SECTION
+         ============================================ -->
+    <section class="section stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card" data-animate="fade-up">
+                    <div class="stat-icon">🚀</div>
+                    <div class="stat-value"><span class="counter" data-target="50000">0</span>+</div>
+                    <div class="stat-name">Active Users</div>
+                </div>
+                <div class="stat-card" data-animate="fade-up" data-delay="100">
+                    <div class="stat-icon">⚡</div>
+                    <div class="stat-value"><span class="counter" data-target="99.9">0</span>%</div>
+                    <div class="stat-name">Uptime SLA</div>
+                </div>
+                <div class="stat-card" data-animate="fade-up" data-delay="200">
+                    <div class="stat-icon">🌍</div>
+                    <div class="stat-value"><span class="counter" data-target="120">0</span>+</div>
+                    <div class="stat-name">Countries</div>
+                </div>
+                <div class="stat-card" data-animate="fade-up" data-delay="300">
+                    <div class="stat-icon">⭐</div>
+                    <div class="stat-value"><span class="counter" data-target="4.9">0</span></div>
+                    <div class="stat-name">Average Rating</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         PRICING SECTION
+         ============================================ -->
+    <section class="section pricing-section" id="pricing">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Pricing</span>
+                <h2 class="section-title">Simple, transparent <span class="gradient-text">pricing</span></h2>
+                <p class="section-subtitle">Choose the plan that's right for you. All plans include a 14-day free trial.</p>
+                
+                <div class="pricing-toggle">
+                    <span class="toggle-label" data-period="monthly">Monthly</span>
+                    <button class="toggle-switch" id="pricingToggle">
+                        <span class="toggle-slider"></span>
+                    </button>
+                    <span class="toggle-label" data-period="yearly">Yearly <span class="save-badge">Save 20%</span></span>
+                </div>
+            </div>
+            
+            <div class="pricing-grid">
+                <!-- Starter Plan -->
+                <div class="pricing-card" data-animate="fade-up">
+                    <div class="pricing-header">
+                        <h3 class="plan-name">Starter</h3>
+                        <p class="plan-desc">Perfect for individuals and small projects</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="currency">$</span>
+                        <span class="price" data-monthly="19" data-yearly="15">19</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check">✓</span> Up to 5 projects</li>
+                        <li><span class="check">✓</span> 10GB storage</li>
+                        <li><span class="check">✓</span> Basic analytics</li>
+                        <li><span class="check">✓</span> Email support</li>
+                        <li class="disabled"><span class="check">✗</span> Advanced integrations</li>
+                        <li class="disabled"><span class="check">✗</span> Custom domain</li>
+                    </ul>
+                    <a href="#" class="btn btn-glass btn-block">Get Started</a>
+                </div>
+                
+                <!-- Pro Plan -->
+                <div class="pricing-card featured" data-animate="fade-up" data-delay="100">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3 class="plan-name">Pro</h3>
+                        <p class="plan-desc">Best for growing teams and businesses</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="currency">$</span>
+                        <span class="price" data-monthly="49" data-yearly="39">49</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check">✓</span> Unlimited projects</li>
+                        <li><span class="check">✓</span> 100GB storage</li>
+                        <li><span class="check">✓</span> Advanced analytics</li>
+                        <li><span class="check">✓</span> Priority support</li>
+                        <li><span class="check">✓</span> Advanced integrations</li>
+                        <li><span class="check">✓</span> Custom domain</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary btn-block">Get Started</a>
+                </div>
+                
+                <!-- Enterprise Plan -->
+                <div class="pricing-card" data-animate="fade-up" data-delay="200">
+                    <div class="pricing-header">
+                        <h3 class="plan-name">Enterprise</h3>
+                        <p class="plan-desc">For large organizations with custom needs</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="currency">$</span>
+                        <span class="price" data-monthly="149" data-yearly="119">149</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li><span class="check">✓</span> Everything in Pro</li>
+                        <li><span class="check">✓</span> Unlimited storage</li>
+                        <li><span class="check">✓</span> Custom integrations</li>
+                        <li><span class="check">✓</span> Dedicated support</li>
+                        <li><span class="check">✓</span> SLA guarantee</li>
+                        <li><span class="check">✓</span> SSO & SAML</li>
+                    </ul>
+                    <a href="#" class="btn btn-glass btn-block">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         COMPARISON TABLE
+         ============================================ -->
+    <section class="section comparison-section">
+        <div class="container">
+            <h3 class="comparison-title" data-animate="fade-up">Compare all features</h3>
+            <div class="comparison-table-wrapper" data-animate="fade-up">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Starter</th>
+                            <th class="highlight">Pro</th>
+                            <th>Enterprise</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Projects</td>
+                            <td>5</td>
+                            <td class="highlight">Unlimited</td>
+                            <td>Unlimited</td>
+                        </tr>
+                        <tr>
+                            <td>Storage</td>
+                            <td>10GB</td>
+                            <td class="highlight">100GB</td>
+                            <td>Unlimited</td>
+                        </tr>
+                        <tr>
+                            <td>Team Members</td>
+                            <td>3</td>
+                            <td class="highlight">10</td>
+                            <td>Unlimited</td>
+                        </tr>
+                        <tr>
+                            <td>API Access</td>
+                            <td><span class="check-mark">✓</span></td>
+                            <td class="highlight"><span class="check-mark">✓</span></td>
+                            <td><span class="check-mark">✓</span></td>
+                        </tr>
+                        <tr>
+                            <td>Custom Domain</td>
+                            <td><span class="cross-mark">✗</span></td>
+                            <td class="highlight"><span class="check-mark">✓</span></td>
+                            <td><span class="check-mark">✓</span></td>
+                        </tr>
+                        <tr>
+                            <td>SSO / SAML</td>
+                            <td><span class="cross-mark">✗</span></td>
+                            <td class="highlight"><span class="cross-mark">✗</span></td>
+                            <td><span class="check-mark">✓</span></td>
+                        </tr>
+                        <tr>
+                            <td>Priority Support</td>
+                            <td><span class="cross-mark">✗</span></td>
+                            <td class="highlight"><span class="check-mark">✓</span></td>
+                            <td><span class="check-mark">✓</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         TESTIMONIALS
+         ============================================ -->
+    <section class="section testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">Loved by <span class="gradient-text">thousands</span></h2>
+                <p class="section-subtitle">See what our customers have to say about their experience.</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card" data-animate="fade-up">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"LaunchKit has transformed how we build products. The AI features alone saved us hundreds of hours. Absolutely game-changing."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SK</div>
+                        <div class="author-info">
+                            <span class="author-name">Sarah Kim</span>
+                            <span class="author-role">CEO at TechStart</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card" data-animate="fade-up" data-delay="100">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"The best investment we've made this year. Our team's productivity has increased by 40% since switching to LaunchKit."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MJ</div>
+                        <div class="author-info">
+                            <span class="author-name">Michael Johnson</span>
+                            <span class="author-role">CTO at ScaleUp</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card" data-animate="fade-up" data-delay="200">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"Finally, a tool that actually delivers on its promises. The integrations work flawlessly and support is incredible."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">EW</div>
+                        <div class="author-info">
+                            <span class="author-name">Emily Watson</span>
+                            <span class="author-role">Product Lead at Innovate</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card large" data-animate="fade-up">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"We evaluated 15 different platforms before choosing LaunchKit. It's the only one that truly understands what modern teams need. The collaboration features are unmatched, and the analytics give us insights we never had before."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">DR</div>
+                        <div class="author-info">
+                            <span class="author-name">David Rodriguez</span>
+                            <span class="author-role">VP of Engineering at Fortune 500</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card" data-animate="fade-up" data-delay="100">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"Simple, powerful, and beautiful. LaunchKit checks all the boxes. Highly recommend for any startup."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AL</div>
+                        <div class="author-info">
+                            <span class="author-name">Anna Lee</span>
+                            <span class="author-role">Founder at CreativeHub</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card" data-animate="fade-up" data-delay="200">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"The dark mode is chef's kiss. But seriously, this platform has everything we need and more."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JT</div>
+                        <div class="author-info">
+                            <span class="author-name">James Thompson</span>
+                            <span class="author-role">Developer at BuildIt</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         TIMELINE SECTION
+         ============================================ -->
+    <section class="section timeline-section">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Our Journey</span>
+                <h2 class="section-title">Built for the <span class="gradient-text">future</span></h2>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item" data-animate="fade-up">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2021</span>
+                        <h4 class="timeline-title">The Beginning</h4>
+                        <p class="timeline-desc">Founded with a mission to simplify software development for everyone.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-animate="fade-up">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2022</span>
+                        <h4 class="timeline-title">Series A Funding</h4>
+                        <p class="timeline-desc">Raised $15M to accelerate product development and expand the team.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-animate="fade-up">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2023</span>
+                        <h4 class="timeline-title">AI Integration</h4>
+                        <p class="timeline-desc">Launched AI-powered features that revolutionized our platform.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item" data-animate="fade-up">
+                    <div class="timeline-marker active"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2024</span>
+                        <h4 class="timeline-title">Global Expansion</h4>
+                        <p class="timeline-desc">Now serving 50,000+ users across 120+ countries worldwide.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FAQ SECTION
+         ============================================ -->
+    <section class="section faq-section" id="faq">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">FAQ</span>
+                <h2 class="section-title">Frequently asked <span class="gradient-text">questions</span></h2>
+                <p class="section-subtitle">Everything you need to know about the product and billing.</p>
+            </div>
+            
+            <div class="faq-grid">
+                <div class="faq-item" data-animate="fade-up">
+                    <button class="faq-question">
+                        <span>How does the 14-day free trial work?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Start your free trial with full access to all Pro features. No credit card required. At the end of the trial, choose a plan that fits your needs or continue with our free tier.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-animate="fade-up" data-delay="50">
+                    <button class="faq-question">
+                        <span>Can I change my plan later?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely! You can upgrade or downgrade your plan at any time. Changes take effect immediately, and we'll prorate any billing differences.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-animate="fade-up" data-delay="100">
+                    <button class="faq-question">
+                        <span>What payment methods do you accept?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We accept all major credit cards (Visa, MasterCard, American Express), PayPal, and bank transfers for Enterprise plans. All payments are securely processed through Stripe.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-animate="fade-up" data-delay="150">
+                    <button class="faq-question">
+                        <span>Is there a refund policy?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! We offer a 30-day money-back guarantee. If you're not satisfied with LaunchKit for any reason, contact our support team for a full refund.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-animate="fade-up" data-delay="200">
+                    <button class="faq-question">
+                        <span>Do you offer discounts for startups?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes! We offer special pricing for early-stage startups. Contact our sales team with information about your company to learn more about our startup program.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-animate="fade-up" data-delay="250">
+                    <button class="faq-question">
+                        <span>How secure is my data?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Security is our top priority. We use AES-256 encryption, are SOC 2 Type II certified, and comply with GDPR. Your data is stored in secure, redundant data centers.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         TEAM SECTION
+         ============================================ -->
+    <section class="section team-section">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Our Team</span>
+                <h2 class="section-title">Meet the <span class="gradient-text">makers</span></h2>
+                <p class="section-subtitle">A passionate team dedicated to building the future of software.</p>
+            </div>
+            
+            <div class="team-grid">
+                <div class="team-card" data-animate="fade-up">
+                    <div class="team-avatar">
+                        <div class="avatar-placeholder">JD</div>
+                    </div>
+                    <h4 class="team-name">John Davis</h4>
+                    <p class="team-role">CEO & Co-Founder</p>
+                    <div class="team-social">
+                        <a href="#" class="social-link">𝕏</a>
+                        <a href="#" class="social-link">in</a>
+                    </div>
+                </div>
+                
+                <div class="team-card" data-animate="fade-up" data-delay="100">
+                    <div class="team-avatar">
+                        <div class="avatar-placeholder">SC</div>
+                    </div>
+                    <h4 class="team-name">Sarah Chen</h4>
+                    <p class="team-role">CTO & Co-Founder</p>
+                    <div class="team-social">
+                        <a href="#" class="social-link">𝕏</a>
+                        <a href="#" class="social-link">in</a>
+                    </div>
+                </div>
+                
+                <div class="team-card" data-animate="fade-up" data-delay="200">
+                    <div class="team-avatar">
+                        <div class="avatar-placeholder">MR</div>
+                    </div>
+                    <h4 class="team-name">Mike Roberts</h4>
+                    <p class="team-role">Head of Design</p>
+                    <div class="team-social">
+                        <a href="#" class="social-link">𝕏</a>
+                        <a href="#" class="social-link">in</a>
+                    </div>
+                </div>
+                
+                <div class="team-card" data-animate="fade-up" data-delay="300">
+                    <div class="team-avatar">
+                        <div class="avatar-placeholder">EP</div>
+                    </div>
+                    <h4 class="team-name">Emma Park</h4>
+                    <p class="team-role">Head of Engineering</p>
+                    <div class="team-social">
+                        <a href="#" class="social-link">𝕏</a>
+                        <a href="#" class="social-link">in</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         BLOG PREVIEW
+         ============================================ -->
+    <section class="section blog-section" id="blog">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Blog</span>
+                <h2 class="section-title">Latest <span class="gradient-text">insights</span></h2>
+                <p class="section-subtitle">Stay up to date with the latest news, tips, and best practices.</p>
+            </div>
+            
+            <div class="blog-grid">
+                <article class="blog-card featured" data-animate="fade-up">
+                    <div class="blog-image">
+                        <div class="image-placeholder gradient-purple"></div>
+                        <span class="blog-category">Product</span>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">Dec 15, 2024</span>
+                        <h3 class="blog-title">Introducing AI-Powered Automation: The Future is Here</h3>
+                        <p class="blog-excerpt">Discover how our new AI features can transform your workflow and boost productivity by up to 10x.</p>
+                        <a href="#" class="blog-link">Read more →</a>
+                    </div>
+                </article>
+                
+                <article class="blog-card" data-animate="fade-up" data-delay="100">
+                    <div class="blog-image">
+                        <div class="image-placeholder gradient-blue"></div>
+                        <span class="blog-category">Engineering</span>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">Dec 10, 2024</span>
+                        <h3 class="blog-title">How We Scaled to 1 Million Requests per Second</h3>
+                        <p class="blog-excerpt">A deep dive into our infrastructure and the technical decisions that made it possible.</p>
+                        <a href="#" class="blog-link">Read more →</a>
+                    </div>
+                </article>
+                
+                <article class="blog-card" data-animate="fade-up" data-delay="200">
+                    <div class="blog-image">
+                        <div class="image-placeholder gradient-green"></div>
+                        <span class="blog-category">Tips</span>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">Dec 5, 2024</span>
+                        <h3 class="blog-title">10 Productivity Hacks Every Team Should Know</h3>
+                        <p class="blog-excerpt">Simple but powerful techniques to help your team work smarter, not harder.</p>
+                        <a href="#" class="blog-link">Read more →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CTA SECTION
+         ============================================ -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-card glass" data-animate="fade-up">
+                <div class="cta-content">
+                    <h2 class="cta-title">Ready to get started?</h2>
+                    <p class="cta-subtitle">Join 50,000+ teams already using LaunchKit to build better products.</p>
+                    <div class="cta-actions">
+                        <a href="#" class="btn btn-white btn-lg">Start Free Trial</a>
+                        <a href="#" class="btn btn-ghost-white btn-lg">Schedule Demo</a>
+                    </div>
+                    <p class="cta-note">No credit card required • 14-day free trial • Cancel anytime</p>
+                </div>
+                <div class="cta-decoration">
+                    <div class="decoration-circle"></div>
+                    <div class="decoration-circle"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         EMAIL CAPTURE / NEWSLETTER
+         ============================================ -->
+    <section class="section newsletter-section">
+        <div class="container">
+            <div class="newsletter-card" data-animate="fade-up">
+                <div class="newsletter-content">
+                    <h3 class="newsletter-title">Stay in the loop</h3>
+                    <p class="newsletter-desc">Get the latest updates, tips, and exclusive offers delivered to your inbox.</p>
+                </div>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Enter your email" class="newsletter-input" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER
+         ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <span class="logo-icon">◆</span>
+                        <span class="logo-text">LaunchKit<span class="logo-accent">AI</span></span>
+                    </a>
+                    <p class="footer-desc">Building the future of software development. One line of code at a time.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-icon" aria-label="Twitter">𝕏</a>
+                        <a href="#" class="social-icon" aria-label="LinkedIn">in</a>
+                        <a href="#" class="social-icon" aria-label="GitHub">⌘</a>
+                        <a href="#" class="social-icon" aria-label="Discord">💬</a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 class="footer-title">Product</h4>
+                    <ul>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Integrations</a></li>
+                        <li><a href="#">Changelog</a></li>
+                        <li><a href="#">Roadmap</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 class="footer-title">Company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers <span class="hiring-badge">Hiring</span></a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Partners</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 class="footer-title">Resources</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">API Reference</a></li>
+                        <li><a href="#">Guides</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 class="footer-title">Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p class="copyright">© 2024 LaunchKit AI. All rights reserved.</p>
+                <div class="footer-badges">
+                    <span class="badge">SOC 2</span>
+                    <span class="badge">GDPR</span>
+                    <span class="badge">ISO 27001</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================
+         MODAL
+         ============================================ -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal glass" id="modal">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-content">
+                <h3 class="modal-title">Get Started Free</h3>
+                <p class="modal-desc">Create your account and start building in minutes.</p>
+                <form class="modal-form" id="signupForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" placeholder="••••••••" required minlength="8">
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Create Account</button>
+                </form>
+                <p class="modal-footer">Already have an account? <a href="#">Sign in</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================
+         TOAST NOTIFICATIONS
+         ============================================ -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
